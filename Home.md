@@ -9,3 +9,7 @@ https://blog.csdn.net/honour2sword/article/details/38265879
 
 掌握Android图像显示原理
 https://blog.csdn.net/tyuiof/article/details/108911079
+
+Bitmap到底占用多大内存
+http://www.52im.net/thread-147-1-1.html
+http://www.52im.net/thread-148-1-1.html
