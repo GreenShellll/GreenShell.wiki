@@ -13,3 +13,8 @@ https://blog.csdn.net/tyuiof/article/details/108911079
 Bitmap到底占用多大内存
 http://www.52im.net/thread-147-1-1.html
 http://www.52im.net/thread-148-1-1.html
+
+
+https://github.com/wbo4958/jianshu/blob/master/docs/android-hwui/SurfaceFlinger%E4%B8%ADBuffer%E7%9A%84%E5%88%9B%E5%BB%BA%E4%B8%8E%E6%98%BE%E7%A4%BA/SurfaceFlinger%E4%B8%ADBuffer%E7%9A%84%E5%88%9B%E5%BB%BA%E4%B8%8E%E6%98%BE%E7%A4%BA.md
+
+https://blog.csdn.net/yangwen123/article/details/22647255
