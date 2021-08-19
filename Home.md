@@ -9,6 +9,8 @@ https://blog.csdn.net/u012654756/category_9010215.html
 android display框架与数据流
 https://blog.csdn.net/honour2sword/article/details/38265879
 
+Android Bander设计与实现 - 设计篇
+https://blog.csdn.net/universus/article/details/6211589
 
 android开发高手课
 https://blog.yorek.xyz/android/3rd-library/3rd-library-source-code/
