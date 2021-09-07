@@ -15,6 +15,9 @@ https://blog.csdn.net/universus/article/details/6211589
 android开发高手课
 https://blog.yorek.xyz/android/3rd-library/3rd-library-source-code/
 
+Android最佳性能实践
+https://guolin.blog.csdn.net/article/details/42238627
+
 掌握Android图像显示原理
 https://blog.csdn.net/tyuiof/article/details/108911079
 
