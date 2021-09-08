@@ -23,6 +23,8 @@ https://blog.csdn.net/tyuiof/article/details/108911079
 
 
 
+Android上的ART虚拟机
+https://paul.pub/android-art-vm/
 
 https://github.com/JsonChao/Awesome-Android-Notebook
 
