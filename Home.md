@@ -46,6 +46,15 @@ https://blog.csdn.net/honour2sword/article/details/38265879
 
 
 
+## Android音视频
+https://blog.csdn.net/ljx1400052550/article/details/114578269?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_title~default-1.no_search_link&spm=1001.2101.3001.4242
+
+Android ACodec状态机模型
+https://blog.csdn.net/u012188065/article/details/104151450?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-1.no_search_link&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-1.no_search_link
+
+
+
+
 
 
 
