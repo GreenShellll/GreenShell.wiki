@@ -6,6 +6,10 @@ https://abelsu7.top/2019/07/07/kvm-memory-virtualization/#3-3-%E5%AE%9E%E9%99%85
 带着问题看android
 https://blog.csdn.net/u012654756/category_9010215.html
 
+
+Android Window 机制探索
+https://blog.csdn.net/qian520ao/article/details/78555397?utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-1.essearch_pc_relevant&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-1.essearch_pc_relevant
+
 android display框架与数据流
 https://blog.csdn.net/honour2sword/article/details/38265879
 
