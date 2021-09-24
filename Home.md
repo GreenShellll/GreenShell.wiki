@@ -1,9 +1,11 @@
 Welcome to the GreenShell wiki!
 
 qemu内存：
+
 https://abelsu7.top/2019/07/07/kvm-memory-virtualization/#3-3-%E5%AE%9E%E9%99%85%E5%86%85%E5%AD%98%E7%9A%84%E5%88%86%E9%85%8D
 
 带着问题看android
+
 https://blog.csdn.net/u012654756/category_9010215.html
 
 
@@ -69,12 +71,18 @@ https://www.cxyzjd.com/article/yanbixing123/88937106
 
 ## 
 android组件跳转
+
 https://zhuanlan.zhihu.com/p/139358840
 
 
 ##计算机程序设计艺术
+
 http://www.j9p.com/down/528284.html
 
 
+##
+https://kylingo.gitbooks.io/weekly/content/topic/launch/
 
+过场动画
+沿着finish draw向下滑动，找到system_server->android.display，向右滑动，最后一个出现 win animation done的地方，就是动画结束的时间点。
 
