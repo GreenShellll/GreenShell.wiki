@@ -27,7 +27,8 @@ https://guolin.blog.csdn.net/article/details/42238627
 掌握Android图像显示原理
 https://blog.csdn.net/tyuiof/article/details/108911079
 
-
+抖音 Android 性能优化系列: Java 内存优化篇
+https://juejin.cn/post/6908517174667804680#heading-27
 
 Android上的ART虚拟机
 https://paul.pub/android-art-vm/
