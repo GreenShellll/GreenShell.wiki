@@ -29,6 +29,8 @@ https://blog.csdn.net/tyuiof/article/details/108911079
 
 抖音 Android 性能优化系列: Java 内存优化篇
 https://juejin.cn/post/6908517174667804680#heading-27
+深入探索Android启动速度优化（上
+https://juejin.cn/post/6844904093786308622#heading-120
 
 Android上的ART虚拟机
 https://paul.pub/android-art-vm/
