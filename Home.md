@@ -52,7 +52,7 @@ https://blog.csdn.net/yangwen123/article/details/22647255
 https://blog.csdn.net/honour2sword/article/details/38265879
 
 
-
+DEF CON 29 - Brian Hong - Sleight of ARM: Demystifying Intel Houdini --https://www.youtube.com/watch?v=9oQ5XjA1aq0
 
 
 ## Android音视频
